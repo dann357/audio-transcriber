@@ -1,0 +1,47 @@
+.recorder-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.recorder-btn {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--accent-color);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px 0 var(--accent-glow);
+  transition: all 0.3s ease;
+}
+
+.recorder-btn:hover {
+  transform: translateY(-2px);
+  background: var(--accent-hover);
+  box-shadow: 0 6px 20px 0 var(--accent-glow);
+}
+
+.recorder-btn.recording {
+  background: var(--danger);
+  box-shadow: 0 4px 14px 0 var(--danger-glow);
+}
+
+.recorder-btn.recording:hover {
+  background: #dc2626;
+}
+
+.recorder-status {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.recorder-status.active {
+  color: #f8fafc;
+}
